@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Desarrollador Python Junior",
+    "empresa": "TechNova",
+    "modalidad": "Remoto",
+    "descripcion": "Buscamos perfil junior con bases en Python y SQL.",
+    "enlace": "https://ejemplo.com/1"
+  },
+  {
+    "titulo": "Aprendiz Desarrollo de Software",
+    "empresa": "Soluciones Sur",
+    "modalidad": "Pereira",
+    "descripcion": "Apoyo en desarrollo web y automatización.",
+    "enlace": "https://ejemplo.com/2"
+  }
+]
